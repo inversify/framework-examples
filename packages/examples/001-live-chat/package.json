@@ -6,16 +6,16 @@
   "description": "InversifyJs live chat code example",
   "dependencies": {
     "@hono/node-server": "^2.1.11",
-    "@inversifyjs/http-core": "^5.10.1",
-    "@inversifyjs/http-hono": "^5.10.1",
-    "@inversifyjs/http-sse": "^2.0.30",
+    "@inversifyjs/http-core": "^5.10.2",
+    "@inversifyjs/http-hono": "^5.10.2",
+    "@inversifyjs/http-sse": "^2.0.31",
     "hono": "^4.13.23",
-    "inversify": "^8.3.0"
+    "inversify": "^8.3.1"
   },
   "devDependencies": {
     "@types/node": "26.6.11",
     "eslint": "10.16.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "rimraf": "6.1.4",
     "tslib": "2.9.1",
     "typescript": "6.0.3"
